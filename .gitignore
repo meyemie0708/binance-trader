@@ -1,0 +1,12 @@
+.venv/
+.history
+logs/
+data/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+web/node_modules/
+web/dist/
+web/node_modules/.tmp/
+Keychains/
